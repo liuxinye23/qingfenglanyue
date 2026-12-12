@@ -6038,7 +6038,7 @@ Pass The Hash (PtH) 是攻击者捕获帐号登录凭证后，复用凭证Hash�
 | **sherlock** | 用户名搜索工具 |
 | **email enum** | 邮箱枚举工具 |
 | **Sreg** | 社工信息收集工具 |
-| **usersearch** | 用户搜索聚合 - [usersearch.org](https://usersearch.org/) |
+| **usersearch** | 用户搜索聚合 - [UserSearch.com](https://usersearch.com/) |
 | **User Searcher** | 在2000+网站搜索用户名 |
 
 #### 10.4.4. Hacking Database 黑客数据库
